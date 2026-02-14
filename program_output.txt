@@ -1,0 +1,361 @@
+
+======================================================================
+ PROCEDURAL STORY GENERATOR ENGINE
+ Design Pattern Analysis Project
+======================================================================
+
+This demo showcases 9 design patterns:
+  Creational: Abstract Factory, Builder, Prototype
+  Structural: Composite, Decorator, Bridge
+  Behavioral: Strategy, State, Observer
+
+======================================================================
+
+======================================================================
+ 1. ABSTRACT FACTORY PATTERN
+======================================================================
+Creating themed story elements for different genres...
+
+Genre: FANTASY
+------------------------------
+  Hero: Caspian
+  Traits: brave, curious, kind-hearted
+  Villain: Malachar
+  Setting: The Kingdom of Eldoria
+
+Genre: SCI-FI
+------------------------------
+  Hero: Zephyr-7
+  Traits: resourceful, analytical, compassionate
+  Villain: NEXUS-Prime
+  Setting: The Andromeda Frontier
+
+Genre: HORROR
+------------------------------
+  Hero: Detective Sarah Vale
+  Traits: determined, haunted, perceptive
+  Villain: The Hollow King
+  Setting: Ravenhollow
+
+
+======================================================================
+ 2. BUILDER PATTERN
+======================================================================
+Building stories step by step...
+
+
+--------------------------------------------------
+ Epic Story (detailed)
+--------------------------------------------------
+  Title: The Dragon's Crown
+  Word Count: 555
+  Characters: 3
+
+--------------------------------------------------
+ Short Story (concise)
+--------------------------------------------------
+  Title: A Brief Tale
+  Word Count: 25
+
+======================================================================
+ 3. PROTOTYPE PATTERN
+======================================================================
+Cloning character archetypes with variations...
+
+Available prototypes: 12
+  hero_classic, hero_reluctant, hero_anti, villain_tyrant, villain_mastermind, villain_tragic...
+
+
+--------------------------------------------------
+ Cloning Hero Archetype
+--------------------------------------------------
+  Original: Original Hero - ['brave', 'honorable', 'selfless']
+  Variant 1: Dark Hero - ['brave', 'honorable', 'selfless', 'mysterious', 'brooding']
+  Variant 2: Young Hero - ['combat mastery', 'inspiring presence', 'quick thinking', 'youthful energy']
+
+======================================================================
+ 4. COMPOSITE PATTERN
+======================================================================
+Building hierarchical story structure...
+
+Story Structure:
+  The Nested Tale
+    └─ Act 1: Beginning
+        └─ Chapter 1: The Call
+            └─ Scene: Village Morning
+                └─ 3 elements (Description, Event, Dialogue)
+
+Statistics: {'acts': 1, 'chapters': 1, 'scenes': 1, 'events': 1, 'dialogues': 1, 'descriptions': 1, 'word_count': 25, 'depth': 4}
+
+======================================================================
+ 5. DECORATOR PATTERN
+======================================================================
+Enhancing characters with decorators...
+
+Base Character:
+  Name: Aldric
+  Power: 40
+  Modifiers: []
+
+--------------------------------------------------
+ Adding Enhancements
+--------------------------------------------------
+After title: Sir Aldric, Power: 45
+After magic: Power: 57, Abilities: elemental manipulation
+
+Final modifiers: ['title:knight', 'elemental_magic']
+Action: Aldric attacks with basic combat skills!
+👑 As a Sir, they fight with knightly honor!
+✨ Sir Aldric channels elemental energy and casts elemental manipulation!
+
+======================================================================
+ 6. BRIDGE PATTERN
+======================================================================
+Rendering stories in different formats...
+
+
+--------------------------------------------------
+ Text Output (Summary)
+--------------------------------------------------
+══════════════════════════════════════════════════════════════════════
+                             Bridge Demo
+══════════════════════════════════════════════════════════════════════
+══════════════════════════════════════════════════════════════════════
+                        Bridge Demo (Summary)
+══════════════════════════════════════════════════════════════════════
+
+Genre: fantasy | Words: 25
+
+
+---------------
+Main Characters
+---------------
+
+Hero: Elara - To save the kingdom and discover the...
+
+--------------------------------------------------
+ HTML Output (Preview)
+--------------------------------------------------
+Generated HTML: 2076 characters
+Contains: <head>, <body>, <style>, semantic tags
+
+======================================================================
+ 7. STRATEGY PATTERN
+======================================================================
+Generating plots with different strategies...
+
+Available strategies: ['hero_journey', 'tragedy', 'comedy', 'mystery']
+
+--------------------------------------------------
+ Hero's Journey Plot
+--------------------------------------------------
+Themes: ['growth', 'courage', 'transformation', 'sacrifice', 'redemption']
+Plot points: 12
+Preview:
+PLOT TYPE: Hero's Journey
+THEMES: growth, courage, transformation, sacrifice, redemption
+
+
+============================================================
+ACT I: THE DEPARTURE
+============================================================
+
+THE ORDINARY WORLD
+----------------------------------------
+
+--------------------------------------------------
+ Tragedy Plot
+--------------------------------------------------
+Themes: ['hubris', 'fate', 'downfall', 'recognition', 'catharsis']
+Plot points: 8
+Preview:
+PLOT TYPE: Tragedy
+THEMES: hubris, fate, downfall, recognition, catharsis
+
+
+============================================================
+PROLOGUE: AT THE HEIGHT
+============================================================
+
+In The Kingdom of Eldoria, none stood higher than Thorin.
+
+======================================================================
+ 8. STATE PATTERN
+======================================================================
+Character behavior changes with emotional state...
+
+Initial: Aldric is filled with unwavering resolve.
+Challenge reaction: Aldric faced the challenge with iron will.
+Power modifier: 1.2
+
+--------------------------------------------------
+ Emotional Transitions
+--------------------------------------------------
+
+FEARFUL:
+  Aldric is trembling with barely suppressed terror.
+  Threat reaction: Terror gripped Aldric's heart like an icy fist.
+
+ANGRY:
+  Aldric is burning with barely contained fury.
+  Threat reaction: Aldric's rage found a target. 'FINALLY!'
+
+DETERMINED:
+  Aldric is filled with unwavering resolve.
+  Threat reaction: Aldric stood firm. 'You shall not pass.'
+
+State history: ['determined', 'fearful', 'angry', 'determined']
+
+======================================================================
+ 9. OBSERVER PATTERN
+======================================================================
+Event-driven story progression...
+
+Observers attached: 4
+
+--------------------------------------------------
+ Triggering Events
+--------------------------------------------------
+
+> conflict_start: Aldric -> N/A
+  [PLOT] Tension rises (30%)
+  And so the conflict began, setting the stage for what was to come.
+
+> item_found: Aldric -> N/A
+  Aldric discovered The Sunblade. "This could change everything."
+  A discovery of great importance: The Sunblade!
+
+> battle_start: Aldric -> Malachar
+  Aldric prepared for battle.
+  Malachar prepared for battle.
+  [PLOT] Battle begins! Tension: 55%
+  Steel clashed against steel as battle erupted!
+
+> character_death: Malachar -> Gandrel
+  Aldric cried out in anguish. "No! Gandrel!"
+  [PLOT] Major character death recorded
+  And so, Gandrel fell, their story reaching its tragic end.
+
+> battle_end: Aldric -> Malachar
+  [PLOT] Battle concluded. Tension: 60%
+  The dust settled, revealing the battle's conclusion.
+
+--------------------------------------------------
+ Plot Status
+--------------------------------------------------
+Tension level: 60%
+Current act: 1
+Milestones: ['ACT 1: The Dark Rising', 'Death: Gandrel']
+
+======================================================================
+ FULL INTEGRATION DEMO
+======================================================================
+Generating a complete story using all 9 patterns...
+
+============================================================
+PROCEDURAL STORY GENERATOR ENGINE
+Design Pattern Demonstration
+============================================================
+
+1. ABSTRACT FACTORY PATTERN
+----------------------------------------
+  fantasy: Aldric - ['brave', 'curious', 'kind-hearted']
+  sci-fi: Zephyr-7 - ['resourceful', 'analytical', 'compassionate']
+  horror: Father Marcus - ['determined', 'haunted', 'perceptive']
+
+2. BUILDER PATTERN
+----------------------------------------
+  EpicStoryBuilder: Creates detailed stories
+  ShortStoryBuilder: Creates concise stories
+
+3. PROTOTYPE PATTERN
+----------------------------------------
+  Available prototypes: 12
+  Examples: hero_classic, hero_reluctant, hero_anti, villain_tyrant, villain_mastermind
+
+4. COMPOSITE PATTERN
+----------------------------------------
+  Story > Act > Chapter > Scene > Event/Dialogue
+
+5. DECORATOR PATTERN
+----------------------------------------
+  Enhanced: Champion Test Hero
+  Power: 75
+  Modifiers: ['arcane_magic', 'title:champion']
+
+6. BRIDGE PATTERN
+----------------------------------------
+  Renderers: Detailed, Summary, Outline
+  Formats: Text, HTML, JSON
+
+7. STRATEGY PATTERN
+----------------------------------------
+  Plot types: hero_journey, tragedy, comedy, mystery
+
+8. STATE PATTERN
+----------------------------------------
+  Initial: Hero is filled with unwavering resolve.
+  After fear: Hero is trembling with barely suppressed terror.
+
+9. OBSERVER PATTERN
+----------------------------------------
+  Observers attached: 2
+  Event types: 11
+
+============================================================
+All 9 patterns demonstrated successfully!
+============================================================
+
+--------------------------------------------------
+ Generating Complete Story
+--------------------------------------------------
+Title: The Hero's Destiny
+Genre: fantasy
+Word Count: 552
+Characters: 3
+Patterns Used: Abstract Factory, Builder, Prototype, Composite, Decorator, Bridge, Strategy, State, Observer
+
+--------------------------------------------------
+ Story Preview
+--------------------------------------------------
+══════════════════════════════════════════════════════════════════════
+                          The Hero's Destiny
+══════════════════════════════════════════════════════════════════════
+══════════════════════════════════════════════════════════════════════
+                     The Hero's Destiny (Summary)
+══════════════════════════════════════════════════════════════════════
+
+Genre: fantasy | Words: 552
+
+
+---------------
+Main Characters
+---------------
+
+Hero: Thorin - To save the kingdom and discover their true destiny.
+
+Villain: Morgath - To conquer the realm and achieve immortality.
+
+
+----------------
+Central Conflict
+----------------
+
+The Rising Darkness
+
+The entire realm faces destruction, and all magical creatures will
+perish.
+
+
+-------
+Setting
+-------
+
+The Kingdom of Eldoria
+
+══════...
+
+======================================================================
+ ALL DEMONSTRATIONS COMPLETE!
+======================================================================
+

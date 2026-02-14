@@ -1,0 +1,93 @@
+
+======================================================================
+ PROCEDURAL STORY GENERATOR ENGINE
+ Design Pattern Analysis Project
+======================================================================
+
+This demo showcases 9 design patterns:
+  Creational: Abstract Factory, Builder, Prototype
+  Structural: Composite, Decorator, Bridge
+  Behavioral: Strategy, State, Observer
+
+======================================================================
+
+======================================================================
+ 1. ABSTRACT FACTORY PATTERN
+======================================================================
+Creating themed story elements for different genres...
+
+Genre: FANTASY
+------------------------------
+  Hero: Thorin
+  Traits: brave, curious, kind-hearted
+  Villain: Malachar
+  Setting: The Kingdom of Eldoria
+
+Genre: SCI-FI
+------------------------------
+  Hero: Captain Nova
+  Traits: resourceful, analytical, compassionate
+  Villain: The Collective
+  Setting: The Andromeda Frontier
+
+Genre: HORROR
+------------------------------
+  Hero: Dr. Helena Crow
+  Traits: determined, haunted, perceptive
+  Villain: The Hollow King
+  Setting: Ravenhollow
+
+
+======================================================================
+ 2. BUILDER PATTERN
+======================================================================
+Building stories step by step...
+
+
+--------------------------------------------------
+ Epic Story (detailed)
+--------------------------------------------------
+  Title: The Dragon's Crown
+  Word Count: 552
+  Characters: 3
+
+--------------------------------------------------
+ Short Story (concise)
+--------------------------------------------------
+  Title: A Brief Tale
+  Word Count: 25
+
+======================================================================
+ 3. PROTOTYPE PATTERN
+======================================================================
+Cloning character archetypes with variations...
+
+Available prototypes: 12
+  hero_classic, hero_reluctant, hero_anti, villain_tyrant, villain_mastermind, villain_tragic...
+
+
+--------------------------------------------------
+ Cloning Hero Archetype
+--------------------------------------------------
+  Original: Original Hero - ['brave', 'honorable', 'selfless']
+  Variant 1: Dark Hero - ['brave', 'honorable', 'selfless', 'mysterious', 'brooding']
+  Variant 2: Young Hero - ['combat mastery', 'inspiring presence', 'quick thinking', 'youthful energy']
+
+======================================================================
+ 4. COMPOSITE PATTERN
+======================================================================
+Building hierarchical story structure...
+
+Story Structure:
+  The Nested Tale
+Traceback (most recent call last):
+  File "D:\ccdp\challenge-ccdp-master\Targaryen_TUBES_CCDP\main.py", line 381, in <module>
+    main()
+  File "D:\ccdp\challenge-ccdp-master\Targaryen_TUBES_CCDP\main.py", line 365, in main
+    demo_composite()
+  File "D:\ccdp\challenge-ccdp-master\Targaryen_TUBES_CCDP\main.py", line 157, in demo_composite
+    print(f"    \u2514\u2500 Act {act1.number}: {act1.title}")
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 4-5: character maps to <undefined>
